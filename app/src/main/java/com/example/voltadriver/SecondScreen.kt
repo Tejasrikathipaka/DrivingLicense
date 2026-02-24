@@ -71,7 +71,7 @@ fun SecondScreen(navController: NavController?, viewModel: LicenseViewModel) {
                 .padding(top = 50.dp)
         ) {
 
-            // Back arrow
+
             Row(
                 verticalAlignment = Alignment.CenterVertically,
                 modifier = Modifier
